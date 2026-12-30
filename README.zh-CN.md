@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  项目主页 ·
+  <a href="https://lijiaxin0111.github.io/Omni4D-ProjectWeb/">项目主页</a> ·
   <a href="https://github.com/heyuting395-design/Omni4D">Omni4D-Evolve</a> ·
-  arXiv 论文 ·
+  arXiv: Coming Soon ·
   <a href="README.md">English</a>
 </p>
 

@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-Project%20Page-64748B?logo=googlechrome&amp;logoColor=white&amp;labelColor=555" alt="Project Page">
+  <a href="https://lijiaxin0111.github.io/Omni4D-ProjectWeb/"><img src="https://img.shields.io/badge/-Project%20Page-64748B?logo=googlechrome&amp;logoColor=white&amp;labelColor=555" alt="Project Page"></a>
   <a href="https://github.com/heyuting395-design/Omni4D"><img src="https://img.shields.io/badge/-Omni4D--Evolve-2463A6?logo=github&amp;logoColor=white&amp;labelColor=555" alt="Omni4D-Evolve"></a>
-  <img src="https://img.shields.io/badge/-arXiv%20Paper-B31B1B?logo=arxiv&amp;logoColor=white&amp;labelColor=555" alt="arXiv Paper">
+  <img src="https://img.shields.io/badge/arXiv-Coming%20Soon-B31B1B?logo=arxiv&amp;logoColor=white&amp;labelColor=555" alt="arXiv: Coming Soon">
   <a href="README.zh-CN.md"><img src="https://img.shields.io/badge/-%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3-16846C?logo=readthedocs&amp;logoColor=white&amp;labelColor=555" alt="中文文档"></a>
 </p>
 
