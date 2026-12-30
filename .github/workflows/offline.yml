@@ -1,0 +1,74 @@
+name: Offline checks
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install CPU dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install -r requirements.txt
+      - name: Verify sources and examples
+        run: |
+          python -m eager4d verify
+          python -m eager4d demo
+          python -m eager4d variants
+          python -S -m eager4d.paper
+          python -S -m eager4d.paper --table3
+      - name: Run regression suite
+        run: python -m unittest discover -s tests -v
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build the default image without local submodules or credentials
+        run: |
+          mkdir -p runs data checkpoints .auth
+          touch configs/local.toml configs/exclude-me.txt runs/private data/private checkpoints/private .auth/private
+          docker build -t eager4d:offline .
+      - name: Check the release as an unprivileged user
+        run: |
+          docker run --rm --network none eager4d:offline sh -ec '
+            test "$(id -u)" != 0
+            for file in configs/local.toml configs/exclude-me.txt runs/private data/private checkpoints/private .auth/private; do
+              test ! -e "$file"
+            done
+            python -m eager4d verify
+            python -S -m eager4d.paper --table3
+            python -m unittest discover -s tests -v
+          '
+          docker run --rm --network none eager4d:offline
+
+  personal-videos:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - name: Check video inputs and SSH client without submodules or keys
+        run: |
+          python -X utf8 -m eager4d demo
+          python -X utf8 -m eager4d.videos --help
+          python -X utf8 -m unittest discover -s tests -p test_videos.py -v

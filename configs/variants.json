@@ -1,0 +1,7 @@
+{
+  "dream-rsi":    {"label": "Dream-RSI",  "heg": false, "aee": false, "ccse": false},
+  "heg-only":     {"label": "HEG only",   "heg": true,  "aee": false, "ccse": false},
+  "without-ccse": {"label": "w/o CCSE",   "heg": true,  "aee": true,  "ccse": false},
+  "without-aee":  {"label": "w/o AEE",    "heg": true,  "aee": false, "ccse": true},
+  "eager4d":      {"label": "EAGER4D",    "heg": true,  "aee": true,  "ccse": true}
+}

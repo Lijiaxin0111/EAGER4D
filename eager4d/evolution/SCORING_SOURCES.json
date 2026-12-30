@@ -1,0 +1,153 @@
+{
+  "schema": "dream-source-scorer-overlay-v1",
+  "official_root": "third_party/4DCodeBench/scorer",
+  "official_modified": false,
+  "source_inventory": {
+    "__init__.py": "7c9231346e26895659dfbf0c0dbf0c01fb99c71b953bddcc3eafc107a3d6e52d",
+    "__main__.py": "afb71e99b995fe31b173ef1f08b147259a11dc9af264d84bbe374e3c95b3605a",
+    "analytic/__init__.py": "ce9b16c9fb2f0efb5fce6e35d68160f54ef1bbe99aa36c0f77e6d0251bbab53f",
+    "analytic/advection.py": "d81ffbb74e99996b83bb9534a5089eee9c54094b508a89e09131145f955db96b",
+    "analytic/flow.py": "44292ff4869947e5c3066b5c4e405859aea05e18cebcd4224db9f55a03f90189",
+    "analytic/tracks.py": "bd3ea6208413917ebc4ab629d6ffae39dbe646bf26c4244094479ab5a02acae9",
+    "estimators/__init__.py": "4b6657c8afaaeb9a130036bf39ee0cf85a7b4c3cba245718d88b5dcefbdeb523",
+    "estimators/backbones.py": "afbebdb13ec78fd88ca3c16094d02fcfe67dc0cf9f7766c334e38b497dd402f2",
+    "estimators/cotracker.py": "ff37755020dfccd10a0d9e40014ea048a8b788ee753c8f0f671013452e7e2ab3",
+    "estimators/moge.py": "5e85ed0fa13edb1d2437d90c2c00bd1234d04e7308a540231f89632a26fca490",
+    "estimators/raft.py": "28b1650e7d3607caba27f6de2108a804eaecee3f13b0b5768e988238ca842cdc",
+    "estimators/video_depth.py": "84124e1c2e5f665f1fc43270c85ee5837b073c9eefebc962b3120967d237bebe",
+    "estimators/video_depth_anything/__init__.py": "ba7c8d64767b9abd7e077880623bd79e54dbfc963fa150fa1ac4a9f35df7299c",
+    "estimators/video_depth_anything/dinov2.py": "a48d54e9640491e6ef1a13623d7d5941b5ed3e50540f31a2526577a0d53d2db8",
+    "estimators/video_depth_anything/dpt.py": "47b42aa300fe7d5d60a6962cc1107653b0fd1fd2eee57f57dda7a46622c9c3ab",
+    "estimators/video_depth_anything/dpt_temporal.py": "09e240cbee64c297a2b003d911c764511885192033337d154721732147c0e4d5",
+    "estimators/video_depth_anything/motion_module.py": "6e64571cd1b8c83f62d00777a3fe26fd03da4a3255c9de56f9267613a5001f6c",
+    "execution.py": "6a361abb1dee09ed38d7042c94b4c26c4870c97a5029bde8ff84c45bbb93588f",
+    "gate.py": "6803acd6949cf84d54dfedb932668558ba24429c337ef71f27ac25ea18a43317",
+    "liquid.py": "4be630fbdfd62e3762ca687f2afcbbee617a4b442b490b7c7daee9876165fc2c",
+    "metrics/__init__.py": "e3d423a369aa4f5dcf75da289a1e261595e580c26cc4fb488bde02463d7d3626",
+    "metrics/cloud.py": "48f5529f99d117b86a08d55b7af295e53575b23c2c90d83c83659d101442802b",
+    "metrics/depth.py": "70313064571c999eb4853b0469beb158779acb41eacd0f42819b38e931842871",
+    "metrics/distances.py": "58322f58aade023a2d858cbce27820135865feb2b2328a873142fe90de391ca8",
+    "metrics/dtw.py": "64d4ae464f55a074f02c37521ed6ea22656d544fc56725a9d7740b4e4dd2a090",
+    "metrics/dynamic.py": "e1a813eebcfcb611445e3ddb479c272771b5a774f55e112a3ca9dc968c84b935",
+    "metrics/dynamics.py": "df33b05bb0411b5e3e42e14c8af1a24e935ad16f27c2bb37e25c284b5d78de21",
+    "metrics/error.py": "f54a395289f334390e8023fbab414061da4c76e39a66643f33724e8ae8868123",
+    "metrics/flow.py": "45a318a6837765c7bfb04966153cbfa0a69ad091689c0e44ba803702525509a5",
+    "metrics/frames.py": "9a6830a51307780f2ce4a62091afcd0f8e4d68ec6f9eb558657c2a7ab189c281",
+    "metrics/geophys.py": "f647eecede6e1d869e61656fe92bd6c4cfe29afa8c9086fe275fe935021a49b4",
+    "metrics/interpenetration.py": "587f139b3efee77ce9ceb4b8f050908209e61abacdd8c027d9ffa879e45048fd",
+    "metrics/mesh.py": "a62665200becf6ff591124d202ac651afe7ca6f8f7f89ffda5f2750084085f5c",
+    "metrics/multistart.py": "2d29d535b45220924c3de18f7af23ca87af213a588d14873dda9b1d6a1485185",
+    "metrics/occupancy.py": "4ba9aac34b2915a917bdb797948e0d1c47981f9c633cf5a3f7012646759d65b8",
+    "metrics/registration.py": "9edf7e6fdddc03ad78ffbe6e934359b06f922513b38b7707751980bda1fb72fb",
+    "metrics/semantic.py": "e7e137dc31a39c625da175c672ac14b24a0a0a7188f232785b67bc42863d6fff",
+    "metrics/track2d.py": "74de41920cc56833fc5f7a409907d13094973b8e04439303ecc06c869287e196",
+    "metrics/trajectory.py": "b3bc7f6fc26670a761c0890637066064f27099ca4585f43349118372ac94db44",
+    "metrics/uni3d/__init__.py": "7f1ccbd5d49b43e4663beeda07aa1fdf81f340b7f177db18c99dfa8095ca8a2d",
+    "metrics/uni3d/point_encoder.py": "b4558d77d41009a0b22122287e3880020e520e7a9b6775220b9efd1a58dc518f",
+    "metrics/uni3d/uni3d.py": "3f6c86fb4774d3eb0ae32afd5ae4e4df26955be958f827d5902ef4e943eb4198",
+    "metrics/video_similarity.py": "af91cb40a47b199ada734aadd6ffbad246ef093947bd988304ca59fd25d51cac",
+    "outcome.py": "730a661978f142aa2b8d6e2dec3fc901bd324bbe166aa81df24c84df4e3a6137",
+    "paths.py": "88d29daa266df6ad5b541e8ebe93614bb11e7c971513035008e6586120253717",
+    "prefetch.py": "aa9e8f96cd3d37051c49a2cad7df1b7b8ba0b0515ae2af7628ce7b54b119fb49",
+    "prepare/__init__.py": "69e74d708812ed74353c16b58547bfc857a465354f117cb86131be80447d0bc7",
+    "prepare/__main__.py": "a9ab7dffcadb0c6ab4fa2bfc15948f6d5bed856f0523daebe6657cf2ffa8b239",
+    "raster.py": "29252b8a46cf062d1fd8ca1f3ddd9786e3ccbb03a00f9da5b5a19b69594d539c",
+    "samples.py": "a09a34819f79f097d5c6c7e95300810cb7793d766c42e3729bb5f3a072510b27",
+    "score.py": "9c7b16c455e150d7be1fe79cc2d908b0faae9205cf75ba321261ec6cc4f3481e",
+    "small_components.py": "0a505c9cb393f80619dbd56f1dbddb872ec073e894a6470f087d513b21d0af14",
+    "storage.py": "d1ee3f685f26d674a0a18858b47fd6d6b0f891e6c666c4cbd3a68dedc27ab35e",
+    "tasks.py": "30fd863170d6422c9dcf2e446a48670f8de858389b88633ec958875ee9a952e9",
+    "validation.py": "55f1dee84b0b8d5c389dab46ed4e726e7f9aade4640e6bcda54ec529be8eec69",
+    "vdb.cpp": "754b77df5ae77b7b063ebfbd8e644ad3bb90154ed364ab3b9fe99c60845b444a",
+    "world.py": "4f2007a4e231b8535ee196bbb5d2a4c767105f40c6e8c6a1c9f64e688ca2d7ce"
+  },
+  "extensions": [
+    {
+      "path": "__main__.py",
+      "source_sha256": "afb71e99b995fe31b173ef1f08b147259a11dc9af264d84bbe374e3c95b3605a",
+      "base_sha256": "3346c7469986775e7921440007a662279ad6d30569b0c2486257301f08484d7b",
+      "replacements": [
+        {
+          "old": "    geophys_pass,\n    semantic_pass,\n    uni3d_pass,\n)\nfrom .tasks import GeometryTasks\n\n",
+          "new": "    geophys_pass,\n    semantic_pass,\n    uni3d_pass,\n    video_similarity_pass,\n)\nfrom .tasks import GeometryTasks\n\n"
+        },
+        {
+          "old": "        if worker is not None:\n            worker.close()\n    geometry_pass(items, limits)\n    semantic_pass(items, limits)\n    geophys_pass(items, limits)\n    uni3d_pass(items, limits)\n",
+          "new": "        if worker is not None:\n            worker.close()\n    geometry_pass(items, limits)\n    video_similarity_pass(items, limits)\n    semantic_pass(items, limits)\n    geophys_pass(items, limits)\n    uni3d_pass(items, limits)\n"
+        }
+      ]
+    },
+    {
+      "path": "metrics/dynamic.py",
+      "source_sha256": "e1a813eebcfcb611445e3ddb479c272771b5a774f55e112a3ca9dc968c84b935",
+      "base_sha256": "5c48ae50624e799f304ab7de41771ddf9810c1d8e756a66f645c18ed1421858b",
+      "replacements": [
+        {
+          "old": "    packed = {name: np.empty((frames, height, (width + 7) // 8), dtype=np.uint8)\n              for name in (\"gt\", \"pred\", \"band\")}\n    pixels = np.zeros(2, dtype=np.int64)\n    scores = []\n    for frame, (gt, pred) in zip(range(frames), masks, strict=True):\n        band = boundary_band(gt[None], radius)[0]\n        pixels += [np.count_nonzero(gt), np.count_nonzero(pred)]\n        scores.append(mean_iou((gt & ~band)[None], (pred & ~band)[None]))\n        for name, mask in ((\"gt\", gt), (\"pred\", pred), (\"band\", band)):\n            packed[name][frame] = np.packbits(mask, axis=-1)\n    readings[\"dynamic_pixels\"] = pixels.tolist()\n    readings[\"dynamic_band_px\"] = radius\n    readings[\"dynamic_iou\"] = float(np.mean(scores))\n    readings[\"arrays\"] = {\"dynamic\": {\n        **packed, \"shape\": np.asarray(shape, dtype=np.int64),\n        \"gt_ids\": np.asarray(readings[\"dynamic_gt\"][\"ids\"], dtype=np.uint16),\n",
+          "new": "    packed = {name: np.empty((frames, height, (width + 7) // 8), dtype=np.uint8)\n              for name in (\"gt\", \"pred\", \"band\")}\n    pixels = np.zeros(2, dtype=np.int64)\n    scores, recalls = [], []\n    for frame, (gt, pred) in zip(range(frames), masks, strict=True):\n        band = boundary_band(gt[None], radius)[0]\n        pixels += [np.count_nonzero(gt), np.count_nonzero(pred)]\n        gt_eval, pred_eval = gt & ~band, pred & ~band\n        scores.append(mean_iou(gt_eval[None], pred_eval[None]))\n        positives = np.count_nonzero(gt_eval)\n        if positives:\n            recalls.append(np.count_nonzero(gt_eval & pred_eval) / positives)\n        for name, mask in ((\"gt\", gt), (\"pred\", pred), (\"band\", band)):\n            packed[name][frame] = np.packbits(mask, axis=-1)\n    readings[\"dynamic_pixels\"] = pixels.tolist()\n    readings[\"dynamic_band_px\"] = radius\n    readings[\"dynamic_iou\"] = float(np.mean(scores))\n    # Macro-average over frames that contain at least one evaluated GT pixel.\n    # Empty-GT frames do not define recall and are therefore omitted.\n    readings[\"dynamic_recall\"] = float(np.mean(recalls)) if recalls else None\n    readings[\"arrays\"] = {\"dynamic\": {\n        **packed, \"shape\": np.asarray(shape, dtype=np.int64),\n        \"gt_ids\": np.asarray(readings[\"dynamic_gt\"][\"ids\"], dtype=np.uint16),\n"
+        }
+      ]
+    },
+    {
+      "path": "metrics/video_similarity.py",
+      "source_sha256": "af91cb40a47b199ada734aadd6ffbad246ef093947bd988304ca59fd25d51cac",
+      "base_sha256": null,
+      "content": "\"\"\"Frame-aligned RGB PSNR and SSIM against the source reference video.\n\nThe video gate guarantees equal dimensions, frame count, and frame rate. FFmpeg\nconverts both streams to planar RGB (`gbrp`) and computes metrics without spatial\nalignment, resizing, or temporal remapping. PSNR is reported as both the mean of\nper-frame values and the value from the global mean frame MSE; SSIM is the mean\nof FFmpeg's per-frame RGB `All` values. Exact matches are capped at 100 dB so\nthe JSON reward remains finite.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport math\nimport re\nimport subprocess\nimport tempfile\nfrom pathlib import Path\n\n\n_NUMBER = r\"(?:[0-9.eE+\\-]+|inf|-inf|nan)\"\n_PSNR = re.compile(rf\"mse_avg:({_NUMBER}).*?psnr_avg:({_NUMBER})\", re.IGNORECASE)\n_SSIM = re.compile(rf\"All:({_NUMBER})\", re.IGNORECASE)\n_PSNR_CAP_DB = 100.0\n\n\ndef _run(reference: Path, rendered: Path, filter_name: str, stats: Path) -> None:\n    options = f'stats_file={stats}:shortest=1'\n    if filter_name == 'psnr':\n        options += ':stats_version=2'\n    graph = (f\"[0:v]format=gbrp[ref];[1:v]format=gbrp[render];\"\n             f\"[ref][render]{filter_name}={options}\")\n    result = subprocess.run(\n        [\"ffmpeg\", \"-hide_banner\", \"-loglevel\", \"error\", \"-nostdin\", \"-threads\", \"1\",\n         \"-i\", str(reference), \"-i\", str(rendered), \"-filter_complex\", graph,\n         \"-an\", \"-fps_mode\", \"passthrough\", \"-f\", \"null\", \"-\"],\n        capture_output=True, text=True, timeout=3600,\n    )\n    if result.returncode:\n        raise RuntimeError(f\"FFmpeg {filter_name} failed: {result.stderr[-2000:]}\")\n\n\ndef video_similarity(reference: str | Path, rendered: str | Path) -> dict:\n    \"\"\"Compute frame-aligned RGB PSNR and SSIM for two gated videos.\"\"\"\n    reference, rendered = Path(reference), Path(rendered)\n    with tempfile.TemporaryDirectory(prefix=\"omnirsi-video-metrics-\") as folder:\n        root = Path(folder)\n        psnr_path, ssim_path = root / \"psnr.log\", root / \"ssim.log\"\n        _run(reference, rendered, \"psnr\", psnr_path)\n        _run(reference, rendered, \"ssim\", ssim_path)\n        psnr_rows = [(float(mse), float(psnr)) for mse, psnr in\n                     _PSNR.findall(psnr_path.read_text(errors=\"replace\"))]\n        ssim_rows = [float(value) for value in\n                     _SSIM.findall(ssim_path.read_text(errors=\"replace\"))]\n\n    if not psnr_rows or len(psnr_rows) != len(ssim_rows):\n        raise ValueError(f\"FFmpeg returned mismatched metric frames: PSNR={len(psnr_rows)}, \"\n                         f\"SSIM={len(ssim_rows)}\")\n    if any(not math.isfinite(mse) or not math.isfinite(ssim) for (mse, _), ssim\n           in zip(psnr_rows, ssim_rows, strict=True)):\n        raise ValueError(\"FFmpeg returned non-finite MSE or SSIM\")\n    mean_mse = sum(mse for mse, _ in psnr_rows) / len(psnr_rows)\n    global_psnr = _PSNR_CAP_DB if mean_mse <= 0 else min(\n        _PSNR_CAP_DB, 10.0 * math.log10((255.0 ** 2) / mean_mse))\n    return {\n        \"psnr_rgb_db_mean\": float(sum(min(_PSNR_CAP_DB, psnr) for _, psnr in psnr_rows)\n                                   / len(psnr_rows)),\n        \"psnr_rgb_db_global_mse\": float(global_psnr),\n        \"ssim_rgb_mean\": float(sum(ssim_rows) / len(ssim_rows)),\n        \"video_similarity_frames\": len(psnr_rows),\n    }\n\n\n__all__ = [\"video_similarity\"]\n"
+    },
+    {
+      "path": "outcome.py",
+      "source_sha256": "730a661978f142aa2b8d6e2dec3fc901bd324bbe166aa81df24c84df4e3a6137",
+      "base_sha256": "d96f078ef0170745c753fe18c197eb852288d81b10a0a82185464e37be3d9131",
+      "replacements": [
+        {
+          "old": "# Readings that compare rasterised geometry with the case video. They are excluded on\n# cases whose main object is transparent: the video shows the scene behind the surface\n# the rasteriser draws.\nRASTER_VIDEO_KEYS = (\"dynamic_iou\", \"flow_distribution\", \"track2d_dtw\", \"depth_error\", \"uni3d_moge_scene\")\nTRANSPARENT_CASES = (\"real/internet_01_purple_granular_sand\", \"real/internet_19_fabric_laundry_tumbles\",\n                     \"real/internet_22_viscous_honey_dripping\", \"real/phys101_01_solid_object_dropped\",\n                     \"real/wisa_80k_06_pouring_red_wine\", \"real/wisa_80k_46_wooden_pestle_crushing\")\n",
+          "new": "# Readings that compare rasterised geometry with the case video. They are excluded on\n# cases whose main object is transparent: the video shows the scene behind the surface\n# the rasteriser draws.\nRASTER_VIDEO_KEYS = (\"dynamic_iou\", \"dynamic_recall\", \"flow_distribution\", \"track2d_dtw\", \"depth_error\", \"uni3d_moge_scene\")\nTRANSPARENT_CASES = (\"real/internet_01_purple_granular_sand\", \"real/internet_19_fabric_laundry_tumbles\",\n                     \"real/internet_22_viscous_honey_dripping\", \"real/phys101_01_solid_object_dropped\",\n                     \"real/wisa_80k_06_pouring_red_wine\", \"real/wisa_80k_46_wooden_pestle_crushing\")\n"
+        }
+      ]
+    },
+    {
+      "path": "score.py",
+      "source_sha256": "9c7b16c455e150d7be1fe79cc2d908b0faae9205cf75ba321261ec6cc4f3481e",
+      "base_sha256": "8f5946afa448d2d51ab062d82fee61d88629fc237d1a92f70a894e08cf691c51",
+      "replacements": [
+        {
+          "old": "# reward key -> the detail key holding its number\nREWARD_KEYS: dict[str, str] = {\n    \"dynamic_iou\": \"dynamic_iou\",\n    \"scene_3d\": \"scene_score\",\n    \"trajectory_dtw\": \"trajectory_dtw_score\",\n    \"emd_step\": \"emd_step_score\",\n",
+          "new": "# reward key -> the detail key holding its number\nREWARD_KEYS: dict[str, str] = {\n    \"dynamic_iou\": \"dynamic_iou\",\n    \"dynamic_recall\": \"dynamic_recall\",\n    \"psnr_rgb_db_mean\": \"psnr_rgb_db_mean\",\n    \"psnr_rgb_db_global_mse\": \"psnr_rgb_db_global_mse\",\n    \"ssim_rgb_mean\": \"ssim_rgb_mean\",\n    \"scene_3d\": \"scene_score\",\n    \"trajectory_dtw\": \"trajectory_dtw_score\",\n    \"emd_step\": \"emd_step_score\",\n"
+        },
+        {
+          "old": "COSINE_KEYS = (*SEMANTIC_KEYS, *UNI3D_KEYS)\n# metric type (the values of `--type`) -> the reward keys it owns\nTYPES: dict[str, tuple[str, ...]] = {\n    \"dynamic_iou\": (\"dynamic_iou\",),\n    \"scene_3d\": (\"scene_3d\",),\n    \"trajectory\": (\"trajectory_dtw\",),\n    \"dynamics\": (\"emd_step\",),\n",
+          "new": "COSINE_KEYS = (*SEMANTIC_KEYS, *UNI3D_KEYS)\n# metric type (the values of `--type`) -> the reward keys it owns\nTYPES: dict[str, tuple[str, ...]] = {\n    \"dynamic_iou\": (\"dynamic_iou\", \"dynamic_recall\"),\n    \"video_similarity\": (\"psnr_rgb_db_mean\", \"psnr_rgb_db_global_mse\", \"ssim_rgb_mean\"),\n    \"scene_3d\": (\"scene_3d\",),\n    \"trajectory\": (\"trajectory_dtw\",),\n    \"dynamics\": (\"emd_step\",),\n"
+        },
+        {
+          "old": "# metric type or preparation step -> prefixes of the detail keys it owns\nOWNED_PREFIXES: dict[str, tuple[str, ...]] = {\n    \"dynamic_iou\": (\"dynamic_\",),\n    \"scene_3d\": (\"scene_\",),\n    \"trajectory\": (\"trajectory\",),\n    \"dynamics\": (\"emd_\", \"dynamics_\"),\n",
+          "new": "# metric type or preparation step -> prefixes of the detail keys it owns\nOWNED_PREFIXES: dict[str, tuple[str, ...]] = {\n    \"dynamic_iou\": (\"dynamic_\",),\n    \"video_similarity\": (\"psnr_\", \"ssim_\"),\n    \"scene_3d\": (\"scene_\",),\n    \"trajectory\": (\"trajectory\",),\n    \"dynamics\": (\"emd_\", \"dynamics_\"),\n"
+        },
+        {
+          "old": "}\n\n\nRENDER_TYPES = {\"semantic\", \"geophys\"}   # computed from render.mp4 alone\nGEOMETRY_TYPES = set(TYPES) - RENDER_TYPES\nOWNED_PREFIXES.update({\"registration\": (\"alignment\", \"registration_\"),\n                       \"geometry\": (\"geometry_\",), \"reference\": (\"reference_\",), \"sampling\": (\"sampling_\",), \"paths\": (\"paths_\",)})\n",
+          "new": "}\n\n\nRENDER_TYPES = {\"semantic\", \"geophys\", \"video_similarity\"}   # computed from render.mp4\nGEOMETRY_TYPES = set(TYPES) - RENDER_TYPES\nOWNED_PREFIXES.update({\"registration\": (\"alignment\", \"registration_\"),\n                       \"geometry\": (\"geometry_\",), \"reference\": (\"reference_\",), \"sampling\": (\"sampling_\",), \"paths\": (\"paths_\",)})\n"
+        },
+        {
+          "old": "            print(f\"{item.entry}: geometry: {error}\", file=sys.stderr, flush=True)\n\n\ndef model_pass(items, stage, owner, limits):\n    \"\"\"Compute one model-backed `stage` for every world whose video gate passed.\n\n",
+          "new": "            print(f\"{item.entry}: geometry: {error}\", file=sys.stderr, flush=True)\n\n\ndef video_similarity_pass(items: list[Scored], limits: Timeouts) -> None:\n    \"\"\"Compare gated source/render videos, independently of 3D world validity.\"\"\"\n    from .tasks import GeometryTasks\n\n    for item in items:\n        if \"video_similarity\" not in item.wanted:\n            continue\n        try:\n            with Worker(GeometryTasks, limits.seconds(\"worker\", True)) as worker:\n                worker.call(\"select\", item.entry, item.detail[\"dimensions\"],\n                            timeout=limits.seconds(\"geometry\", True))\n                commit(item, \"video_similarity\",\n                       worker.call(\"metric\", \"video_similarity\",\n                                   timeout=limits.seconds(\"video_similarity\", True)))\n        except TaskFailure as error:\n            failure(item, \"video_similarity\", error)\n\n\ndef model_pass(items, stage, owner, limits):\n    \"\"\"Compute one model-backed `stage` for every world whose video gate passed.\n\n"
+        }
+      ]
+    },
+    {
+      "path": "tasks.py",
+      "source_sha256": "30fd863170d6422c9dcf2e446a48670f8de858389b88633ec958875ee9a952e9",
+      "base_sha256": "b4cd3eae0e7a126b9e8334b849fe6dad76590a54ab0cced2ee29346fa28e237b",
+      "replacements": [
+        {
+          "old": "    def prerequisites(self, name):\n        \"\"\"Return the preparation steps type `name` needs, in order.\"\"\"\n        reference = self.entry.gt.is_dir()\n        if (name in REFERENCE_TYPES and not reference) or name == \"depth\":\n            return []\n        tasks = [\"geometry\"]\n",
+          "new": "    def prerequisites(self, name):\n        \"\"\"Return the preparation steps type `name` needs, in order.\"\"\"\n        reference = self.entry.gt.is_dir()\n        if name == \"video_similarity\":\n            return []\n        if (name in REFERENCE_TYPES and not reference) or name == \"depth\":\n            return []\n        tasks = [\"geometry\"]\n"
+        },
+        {
+          "old": "            if (entry.annotation / MASK_FILENAME).is_file():\n                return annotated_dynamic_iou(Annotation(entry.annotation), self.pred)\n            return {}\n        if not entry.gt.is_dir():\n            return {}\n        if name == \"scene_3d\":\n",
+          "new": "            if (entry.annotation / MASK_FILENAME).is_file():\n                return annotated_dynamic_iou(Annotation(entry.annotation), self.pred)\n            return {}\n        if name == \"video_similarity\":\n            from .metrics.video_similarity import video_similarity\n            return video_similarity(entry.video, entry.world / VIDEO_FILENAME)\n        if not entry.gt.is_dir():\n            return {}\n        if name == \"scene_3d\":\n"
+        }
+      ]
+    }
+  ],
+  "runner_source_sha256": "0a20daf4a7ebec9b7e360aad027aaa570d2232d32fbfde6f4db607b9d054d4c4",
+  "local_runner_sha256": "afa30b0d97807439734088ad3e4b986f3add9c6e4aec22a90c2e288ef3a93f8c"
+}

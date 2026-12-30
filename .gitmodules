@@ -1,0 +1,6 @@
+[submodule "third_party/4DCodeBench"]
+	path = third_party/4DCodeBench
+	url = https://github.com/4DCodeBench/4DCodeBench.git
+[submodule "dream-rsi"]
+	path = third_party/dream-rsi
+	url = https://github.com/google-research/dream-rsi.git

@@ -1,0 +1,5 @@
+# Host-side data checks and Video QA. See docs/REPRODUCE.md for GPU dependencies.
+# Use Python 3.12 for the full experiment.
+numpy==2.3.1
+opencv-python-headless==4.11.0.86
+Pillow==13.0.0

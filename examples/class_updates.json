@@ -1,0 +1,186 @@
+[
+  {
+    "operations": [
+      {
+        "op": "create",
+        "class": {
+          "id": "fine_discrete_structure",
+          "parent_id": null,
+          "definition": "Visible small discrete components move after a rapid spreading event",
+          "observables": [
+            "Small separated components remain visible during outward motion"
+          ],
+          "invariant": "The coarse motion and the small components occupy distinct visible scales",
+          "intervention": "Establish event timing and retain discrete components before surface detail",
+          "contraindication": "No discrete components are visible in the reference",
+          "support_ids": [
+            "train/A0/splash/explore_b0/attempt_00"
+          ],
+          "counterexample_ids": []
+        }
+      }
+    ],
+    "class_kinds": [
+      {
+        "class_id": "fine_discrete_structure",
+        "kind": "reconstruction_challenge"
+      }
+    ],
+    "case_updates": [
+      {
+        "class_id": "fine_discrete_structure",
+        "evidence_ids": [
+          "train/A0/splash/explore_b0/attempt_00"
+        ],
+        "failure_features": [
+          "Small moving components are poorly retained"
+        ],
+        "directions": [
+          {
+            "id": "preserve_discrete_components",
+            "action": "Preserve the visible small components while varying surface appearance",
+            "applicability": "Small discrete components are visible during the event",
+            "contraindication": "The apparent components are only transient illumination",
+            "stance": "support",
+            "evidence_ids": [
+              "train/A0/splash/explore_b0/attempt_00"
+            ]
+          }
+        ]
+      }
+    ],
+    "next_recipe": {
+      "schema": "hierarchical-extractor-policy-v2",
+      "grouping_axes": [
+        "camera_projection",
+        "event_order",
+        "contact_topology",
+        "motion_regime",
+        "occlusion_order",
+        "spatial_scale",
+        "event_phases",
+        "representation_challenge"
+      ],
+      "comparison_modes": [
+        "cross_task_contrast",
+        "failure_contrast",
+        "parent_child_delta",
+        "class_feedback"
+      ],
+      "min_supported_tasks": 2,
+      "max_active_classes": 64,
+      "max_operations_per_update": 12,
+      "max_depth": 6,
+      "max_route_leaves": 3,
+      "extraction_questions": [
+        "Which existing upper classes apply before considering any new class?",
+        "Which existing parent operations can this case assess using their stable identities?",
+        "What visible distinction requires a child rather than a separate root?",
+        "What do all attempts within this case reveal including failures and missing observations?",
+        "Does this case support oppose or leave uncertain each reusable parent operation?",
+        "Should accumulated disagreement refine conditions or distinguish subclasses?"
+      ]
+    },
+    "reuse_reviews": [],
+    "new_root_reasons": [
+      {
+        "class_id": "fine_discrete_structure",
+        "visible_distinction": "A visibly separate scale of moving components needs a reusable challenge class"
+      }
+    ],
+    "new_direction_reasons": [
+      {
+        "class_id": "fine_discrete_structure",
+        "direction_id": "preserve_discrete_components",
+        "visible_distinction": "This operation preserves discrete geometry separately from appearance"
+      }
+    ],
+    "public_summary": "Small discrete components spread across the visible scene",
+    "abstention_reason": ""
+  },
+  {
+    "operations": [
+      {
+        "op": "attach",
+        "class_id": "fine_discrete_structure",
+        "evidence_ids": [
+          "train/A1/rupture/explore_b0/attempt_00"
+        ]
+      }
+    ],
+    "class_kinds": [],
+    "case_updates": [
+      {
+        "class_id": "fine_discrete_structure",
+        "evidence_ids": [
+          "train/A1/rupture/explore_b0/attempt_00"
+        ],
+        "failure_features": [
+          "Small moving components are poorly retained"
+        ],
+        "directions": [
+          {
+            "id": "preserve_discrete_components",
+            "action": "Preserve the visible small components while varying surface appearance",
+            "applicability": "Small discrete components are visible during the event",
+            "contraindication": "The apparent components are only transient illumination",
+            "stance": "support",
+            "evidence_ids": [
+              "train/A1/rupture/explore_b0/attempt_00"
+            ]
+          }
+        ]
+      }
+    ],
+    "next_recipe": {
+      "schema": "hierarchical-extractor-policy-v2",
+      "grouping_axes": [
+        "camera_projection",
+        "event_order",
+        "contact_topology",
+        "motion_regime",
+        "occlusion_order",
+        "spatial_scale",
+        "event_phases",
+        "representation_challenge"
+      ],
+      "comparison_modes": [
+        "cross_task_contrast",
+        "failure_contrast",
+        "parent_child_delta",
+        "class_feedback"
+      ],
+      "min_supported_tasks": 2,
+      "max_active_classes": 64,
+      "max_operations_per_update": 12,
+      "max_depth": 6,
+      "max_route_leaves": 3,
+      "extraction_questions": [
+        "Which existing upper classes apply before considering any new class?",
+        "Which existing parent operations can this case assess using their stable identities?",
+        "What visible distinction requires a child rather than a separate root?",
+        "What do all attempts within this case reveal including failures and missing observations?",
+        "Does this case support oppose or leave uncertain each reusable parent operation?",
+        "Should accumulated disagreement refine conditions or distinguish subclasses?"
+      ]
+    },
+    "reuse_reviews": [
+      {
+        "class_id": "fine_discrete_structure",
+        "relation": "reuse",
+        "visible_basis": "Small separated components are visible in this different event",
+        "direction_reviews": [
+          {
+            "direction_id": "preserve_discrete_components",
+            "decision": "reuse",
+            "visible_basis": "The same visible discrete structure requires preservation"
+          }
+        ]
+      }
+    ],
+    "new_root_reasons": [],
+    "new_direction_reasons": [],
+    "public_summary": "Small discrete components spread across the visible scene",
+    "abstention_reason": ""
+  }
+]

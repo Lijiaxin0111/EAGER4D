@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="30" viewBox="0 0 140 30" role="img" aria-label="40 Test scenes">
+  <rect x=".5" y=".5" width="139" height="29" rx="15" fill="#f2eeff" stroke="#d6c8fc"/>
+  <path transform="translate(11 6) scale(.9)" d="M2 10Q10 -2 18 10Q10 22 2 10ZM7.5 10a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0" fill="none" stroke="#6542aa" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="81.5" y="19.5" text-anchor="middle" fill="#6542aa" font-family="Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="bold">40 Test scenes</text>
+</svg>

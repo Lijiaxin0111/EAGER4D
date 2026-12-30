@@ -1,0 +1,936 @@
+{
+  "train": [
+    {
+      "id": "batch2_c1_1",
+      "video_id": "1/1",
+      "source_group": "merged-scene-1-1",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "7f6156a07b3f96c9a68d767ba5e8c1f8214a88af19a9698b15c00ad74af38a52",
+      "assets": {
+        "export/dynamic_mask.npz": "b6e0e2bd70e27a122a776b30936167a977d11c4aeacc353d7cc22c6d3575cc51",
+        "export/qa.json": "e608b5f438762e8956b825b2827c367eeae0f32ba394f2eaea1148053906c010"
+      },
+      "annotation_digest": "ba08d9f371d7f76720cbb28c4f918c2fa9a3cdff1cb806ba9a43359770cb3b42",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "release_c1_03",
+      "video_id": "1/3",
+      "source_group": "merged-scene-1-3",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "ebaea852b3bef106b21ea2d55bcab0c3babe9ec4a9478c0a5b851a628593bafc",
+      "assets": {
+        "export/dynamic_mask.npz": "a8d47396f515f091e6790bee22727a090fe874c688492eb3a90aec4c7224709f",
+        "export/qa.json": "fad80bf6307358a03bdb20b644b9b5fa4df12f2ac6948ed7ac6b1bf523c71941"
+      },
+      "annotation_digest": "1bb2cb19db0434eb5ec13b0e076bb85b6251c1bd29a7a493211ece77e8cd9b13",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "batch2_c1_7",
+      "video_id": "1/7",
+      "source_group": "merged-scene-1-7",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "50d8b9bf9d2496e8f4c6c05af9abecaf7ddcacf58081e664213386ccf0493dcd",
+      "assets": {
+        "export/dynamic_mask.npz": "d502cf032b5ce2d2faf9d2b9ef6455073ca70fc7fae4a6d3bfbd7d35a3cbe626",
+        "export/qa.json": "3b9acd472766c669bbbd3eb516ff5b55e2e9e940a86a82079d2e45fc03ab6fe2"
+      },
+      "annotation_digest": "d5df03613023898c616efa4adcf0ecf9ca4dedfc5614cbdaa2badf0ff39aaefe",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "release_c1_13",
+      "video_id": "1/13",
+      "source_group": "merged-scene-1-13",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "301f112950234197bb4a3d6de70ddef5446c7e6a03c4c171e47f975b03767ad7",
+      "assets": {
+        "export/dynamic_mask.npz": "22c17edd00afde8e4bc81bc133e20cfe5e1476c43b920f6b3c34b1f9390a7b65",
+        "export/qa.json": "8befedf3cbdec710ff2b9e9994eb9bf26c06120922f44bb5cfdbd6d122873c9c"
+      },
+      "annotation_digest": "a572ddd1ff84f4facf1406dc82a569a7baaa5827104d244121e5c39634e024b3",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "batch2_c1_27",
+      "video_id": "1/27",
+      "source_group": "merged-scene-1-27",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "dc1320f829bfc69cd6e97466e790ad9ea582dfd6ae3b925fc6ca5ea16505c614",
+      "assets": {
+        "export/dynamic_mask.npz": "6bd124f759dc9292e58c4f5dfb3cc409421a8c1b4773938eeb64c4d9dd0f9b55",
+        "export/qa.json": "cc0555017679e232c56e68f92ce7a14749c4d927d9b01794610ae965e16e2950"
+      },
+      "annotation_digest": "652ba45ffd19bf210f436fba31e0c93319c54759841ed583cf7339f1c66c6523",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "batch2_c1_32",
+      "video_id": "1/32",
+      "source_group": "merged-scene-1-32",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "14acf40b572dd8ab3278a9ba1149b39d0e8a437b1d5145168d45d4b7be5331ea",
+      "assets": {
+        "export/dynamic_mask.npz": "a8ce7432af1b17a467b4b2283e69fa8de45e6ee0919855d31b2c8e2e3ea4ca33",
+        "export/qa.json": "9a45647c2b1b340c41c4dcc4e5e06251602d79c5f3095fd17caa3934cdf83273"
+      },
+      "annotation_digest": "7c77b81bc981ea4a9bd7e5be64bd18ed12031de49b831524b59182f482d93a56",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "batch2_c1_35",
+      "video_id": "1/35",
+      "source_group": "merged-scene-1-35",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "d4fd68b097075c115f7106e7ff5af40d4615ff6f58cb9c28732ec8eda0166461",
+      "assets": {
+        "export/dynamic_mask.npz": "5b2b964899777cf250907a9b9476eb2b439864177f857e7d42e8c8be0fd61bc8",
+        "export/qa.json": "75e7ab512b58fec15c26b8aeccc8aa07f38adc31d5141ef3b9cf67cdc8ea9d64"
+      },
+      "annotation_digest": "3139a43b0efa0eaa49b1d735a6e83a9feb89836601deb6e2e5969d6de0e96048",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "batch2_c2_16",
+      "video_id": "2/16",
+      "source_group": "merged-scene-2-16",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "ffade7d4017d820001e3971a6f43dfe0c330513906ca84898fa413c724eddfbe",
+      "assets": {
+        "export/dynamic_mask.npz": "a26fd1b709531fbb0c62ea9d361e34c69365ab24a46acea9476493c0aac94799",
+        "export/qa.json": "07a85af1372c9f1f529fba567d726febac0bbcb5a7139767a7aabfc870b4192e"
+      },
+      "annotation_digest": "7c815ac4cfcd2d811d68cd0e2e2ab4cb30b93397180debdb37527e46f1b76099",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "release_c2_18",
+      "video_id": "2/18",
+      "source_group": "merged-scene-2-18",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "8cf61df31b436283780b8aee488d5e7e8c7ab4ad660688a5a17488651ed3bf44",
+      "assets": {
+        "export/dynamic_mask.npz": "ad21264e25453ddebb122d6746b59dbe2c4d4866bafe2243d2e35f2d5439d94c",
+        "export/qa.json": "fb58b79d32521f491852fe4f9b2c7d96dab439b2ee50226bdbab91a3dc199bb9"
+      },
+      "annotation_digest": "273df785b7b940bb1561ec36b9e925ca748c8e1877725e9e2e0891bcfe00f282",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "batch2_c2_23",
+      "video_id": "2/23",
+      "source_group": "merged-scene-2-23",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "b344583d3db38b174d6cc9fb9dd5c0de75a302cda9783a1a219ec82d5a7fe368",
+      "assets": {
+        "export/dynamic_mask.npz": "d15a53e7f944f26a25a514e51f41563c23e46345c2a1d7c923f63286cd0e5911",
+        "export/qa.json": "7544b4e81a5c0f3a18317026db1f4019352a711fea3132872a47698533903471"
+      },
+      "annotation_digest": "8db74e085efaeeec2d9783556dbe4696d31acdc72ecf6a85d8b83e4b4e602faa",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "batch2_c2_24",
+      "video_id": "2/24",
+      "source_group": "merged-scene-2-24",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "c752e6080d58b5b9598560034b386d3233834c772dd9722e14c4e1aa5e7d9d90",
+      "assets": {
+        "export/dynamic_mask.npz": "ade9e0ce84a00fa4e639b4cfbf466e0fd1cc25348d46618f812285b91192eff1",
+        "export/qa.json": "7efbdda32840319971b2ac3c1f336040abef7bd4894a95a1d633a0b220cba849"
+      },
+      "annotation_digest": "d1f54e0bb753925f3c878b1187dbc2800057eaf41651629f70a1d891339c112c",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "batch2_c2_25",
+      "video_id": "2/25",
+      "source_group": "merged-scene-2-25",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "b6aacb0318fe3e308b13a8e785c0fd4146a199936ebf4ed7ae09341434afe0a3",
+      "assets": {
+        "export/dynamic_mask.npz": "53e7a1506e4cd252c49050f1f6b376d2006b5c3da6d86905fac6b3ddb1fc54d7",
+        "export/qa.json": "8ddbb72ec6c81ca471783143beac7d992e2a70697e275cad4f3a131f03f65071"
+      },
+      "annotation_digest": "2e33eb9a89f0a7fe094c9029a2ba151eafa1590d3c3d88e1b1394a3744c47553",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "release_c2_29",
+      "video_id": "2/29",
+      "source_group": "merged-scene-2-29",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "ef45f3781063dd4af4ba8a073adc20ef066c1ce94346eccb598634f71fe04051",
+      "assets": {
+        "export/dynamic_mask.npz": "0f9d8a5fbe53831030ad35bae7edf416d3dcedbac3924521d2615f184618344b",
+        "export/qa.json": "888f2a56c9b8b47cec0e661c537efe214ddfaf4409ee20acc3499bce63c61bab"
+      },
+      "annotation_digest": "763b792eb339c5c1cee4e9cba8fbc8768a275bde980f40178020842ed3f72b69",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "batch2_c2_32",
+      "video_id": "2/32",
+      "source_group": "merged-scene-2-32",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "ea27db03537ed30dad15a5b327063a0d35d1b9778ce6407e189629e17e0f9cfe",
+      "assets": {
+        "export/dynamic_mask.npz": "7fbacc1dcb3a7573790acf83030516c0966ee119d47959ebc3ab0979123e1fd7",
+        "export/qa.json": "d858d3e2ad5bf20f6c16e810d217e4a9edc32aba426dc425bcaecedeea605eae"
+      },
+      "annotation_digest": "4d3b4d41bed8b83f7c281142499f0a7a79eb2b7576b603813def57839650aed3",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "batch2_c2_35",
+      "video_id": "2/35",
+      "source_group": "merged-scene-2-35",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "763f356995a3a4650c4a008689d27396b59323e93eb0743641cebd05aaa4057c",
+      "assets": {
+        "export/dynamic_mask.npz": "63ad081cc06dbcc0cef73dff6f14e00f0a7d25db693b6222bc73a5b72f474fa7",
+        "export/qa.json": "8647832993159ede87ef2306a4d4884025ce3c2e270d2775dd96728f26db50e4"
+      },
+      "annotation_digest": "59fc359297ab505ac09aab48e8d37b84444e553fe89959428a6cd4ab46ed6e00",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "batch2_c3_7",
+      "video_id": "3/7",
+      "source_group": "merged-scene-3-7",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "19850727765b10b9b769137acea6303e410a5e3423754bc0658dd14f04099a8b",
+      "assets": {
+        "export/dynamic_mask.npz": "1bed4ddb7587fd51e686eb8722efcae1a9cb6d673a4b32acafe3c19a439ded85",
+        "export/qa.json": "ce04662d2bee474414f9265109a3d8a5e77dc135a5812961b0e067d453ddf06f"
+      },
+      "annotation_digest": "7a1fabfb09e8dad98322d0b7160a50e729282b5455897b807cfa233b358abe2e",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "release_c3_16",
+      "video_id": "3/16",
+      "source_group": "merged-scene-3-16",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "5b00d68027f3a4425ec023ca36bc85c3faab54694dfe34a8f27ddc2fa31f26f7",
+      "assets": {
+        "export/dynamic_mask.npz": "5c831779dc3c7da0fdd69ee6a1c9cd53e0891055f786d25ed3cb383a1bb2f2b6",
+        "export/qa.json": "fd96d10aef31f11bf1fb9aa17373981bdeafab7764a46d1f5b9dcd935e7f9df9"
+      },
+      "annotation_digest": "8c3cfc0a2c4e856ff390fe0593a15420a2cd406584f474cce06d86d467e60a17",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "batch2_c3_17",
+      "video_id": "3/17",
+      "source_group": "merged-scene-3-17",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "c39c99fd650f32c5aed9cd2f3324512fe507066047b45a620643bf450c88ab75",
+      "assets": {
+        "export/dynamic_mask.npz": "3adc68c54b5fcb70f51674b48d91514a44d15a06408788eee1bbc906e2af242d",
+        "export/qa.json": "0412641823b52979ea1a0077fe393520c204e577f6c475478cd23df9b303479a"
+      },
+      "annotation_digest": "16db7e7510e2c45e5ef906f709ee098046a9bb6ebae46397310f767eb81f0b29",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "release_c3_18",
+      "video_id": "3/18",
+      "source_group": "merged-scene-3-18",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "aad8bb934af9a592bc759056e22eb948d8b3ed59755654f75359cf0fddf78625",
+      "assets": {
+        "export/dynamic_mask.npz": "29552cadb21eafd2bf21e59f0bc80f2700f788e7591e87d8d9b891030d0b1c8e",
+        "export/qa.json": "93d3276bf3d44ce8a5247176bddd82b11e836da59c6920e50fda41e3d3e69acd"
+      },
+      "annotation_digest": "75ac4587b3f82a99788a1a5996bcfc0adb20e2c4a9db796e37253b1840c1cdff",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "batch2_c3_22",
+      "video_id": "3/22",
+      "source_group": "merged-scene-3-22",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "f7253309d09984be4780e2f415678bdb279a096846a9aa6528eeeff96f7b0279",
+      "assets": {
+        "export/dynamic_mask.npz": "8f2cd85a71740e3619601e264689642ea4db86dda833403c54e0921e670d44d0",
+        "export/qa.json": "7939299fd8f4e60fe50b4cb97adc8be9424e250133f4d56829939d886173bcd9"
+      },
+      "annotation_digest": "a80d170f25deb14174893f1dfb52894ba4911fe3a11321c772d89347536b4801",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "batch2_c3_23",
+      "video_id": "3/23",
+      "source_group": "merged-scene-3-23",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "73768a183dda63cd0ba3e856110cd51b36a8c957dbca0128e531ea68bb0df6f9",
+      "assets": {
+        "export/dynamic_mask.npz": "b5b21bcc14dc8208a25d8ebbc54f61c70cb970cbb043b1a0f6f1564140351624",
+        "export/qa.json": "e3bf50fe48ba692982dd99969ec9a17497f3d5f85b39109ea9a93e539adbd9aa"
+      },
+      "annotation_digest": "df64b71a57c3120cbd2fd500133a1892055619966223ab6a2695c5e324893cfc",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "batch2_c3_30",
+      "video_id": "3/30",
+      "source_group": "merged-scene-3-30",
+      "evaluation_group": "train",
+      "split": "train",
+      "video_sha256": "8d85f23b6b8b464017bde071894e623a32ce2df73b9f8f04f3fc02235863bf57",
+      "assets": {
+        "export/dynamic_mask.npz": "b519c32c1735073940e68aeb296e67b6ce14e5aed5db79ea42d5e5798e9f2ae8",
+        "export/qa.json": "a0d8674a1db19aa30b099155d5cd4e0c8ac45d91f8e69a00926322af3d1f0abf"
+      },
+      "annotation_digest": "90d6b30a1e98f0106f5459f90ae6d4a067592018b7a23517a80d503374631578",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    }
+  ],
+  "test": [
+    {
+      "id": "heldout_c1_4",
+      "video_id": "1/4",
+      "source_group": "merged-scene-1-4",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "5e19f54bb5f773a4e459ed457d5dc72a014da26e87d1415c8f45691b681e3ea0",
+      "assets": {
+        "export/dynamic_mask.npz": "7271403fd1a30584f12c3fac79790336f9f6eb22487a401aaf0e6b3e2c6b018b",
+        "export/qa.json": "a811517434100c20d94e67fcd65c6675051ca4b6a14de026ce73ea34861ae1b3"
+      },
+      "annotation_digest": "a26e7d8cd59359955860d929e9afbe5395cb8101e811721ddeffddced6191c36",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c1_5",
+      "video_id": "1/5",
+      "source_group": "merged-scene-1-5",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "d35e2303efc8db6a429615766fdb8239360376a1613209cf255ab9fdfbaabd3c",
+      "assets": {
+        "export/dynamic_mask.npz": "39af5bd6039809ea5a4c4f8d8ebcd333a3cdb00635bc6a90178ca2b6ddb966f4",
+        "export/qa.json": "6d4a7ea217fa87a8d2655db1ad14451d0a77026d0868a6894f9c10486bbbff07"
+      },
+      "annotation_digest": "b52c09f5f3e13e7deaa9f0d56b9616f1e70f9bfccff9b2b56d280c4747c02cf7",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c1_6",
+      "video_id": "1/6",
+      "source_group": "merged-scene-1-6",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "568b88316299b7495d25d618913b565bc049bc760bbb35e253fcc259cf896c9e",
+      "assets": {
+        "export/dynamic_mask.npz": "885f9e8366854ff6b4515037aca8bf8056b80fb9038ed15ef5c16749f472fc47",
+        "export/qa.json": "1bee6e170ed239a207a2cd72f497965750d27ee1662e925ae9502c45eefacdf8"
+      },
+      "annotation_digest": "6842e96fea925994cf0100b0da4db7bbda6a084ff8c762d537f22c1cd283ca60",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_8",
+      "video_id": "1/8",
+      "source_group": "merged-scene-1-8",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "c66e1b2d2b0f46b2ad2595248fbae8d4fa27cd1ba50960f68deed7c69a060c45",
+      "assets": {
+        "export/dynamic_mask.npz": "34ad8b016741674aae51404f4454d70269b741dbc1e6664f5e2e3d0e196c0f95",
+        "export/qa.json": "f9482bc7503890f64b1b9e3b36768caba636017ba18c5e4510ee1f4acb02ee9c"
+      },
+      "annotation_digest": "782e68b882b2adec9e81d1dbc7f39981ea690d139b6186593fc634c9dda91c4d",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c1_9",
+      "video_id": "1/9",
+      "source_group": "merged-scene-1-9",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "bdc93bc66b321abc1889978f046b716d12cb4617797f546e820e2226898c411c",
+      "assets": {
+        "export/dynamic_mask.npz": "5c05cd62400052802ba86804d709b4b1f2414d42694b49bd948d43d620d10fb5",
+        "export/qa.json": "31fdee2fa0451dd146656e3ad9bd285c993dd72cce67a60c64770c3ca49d425a"
+      },
+      "annotation_digest": "aa453f1825774ed8e3c8bd845e9a72cf0633adb4c513ce74f8b6423070c8310d",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_10",
+      "video_id": "1/10",
+      "source_group": "merged-scene-1-10",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "cf192f2ef57c15c1f1db06741d5094a4baff7ac733fdf7ae614b188e81bd3035",
+      "assets": {
+        "export/dynamic_mask.npz": "7a22be4861d9005b653bc4b3cd71ada1c31efa5b488b90030c3536eb4b5b3eda",
+        "export/qa.json": "c361d7fa7364c6a29933cb129d18d9bf358ae47f745f630712d60fd8976f1e33"
+      },
+      "annotation_digest": "ca2b42d38e42e2883425e448e1c4001a4a8488c7b7cefb7f60c61735f35ec128",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c1_11",
+      "video_id": "1/11",
+      "source_group": "merged-scene-1-11",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "f3305b89ebd88506197ebdda5afad176a53b04c04e263505e0b48df845c108e3",
+      "assets": {
+        "export/dynamic_mask.npz": "d9e71c4caea93e47558eccc36e21b55714f6159af00567ebc557391f6f523607",
+        "export/qa.json": "3c310ff83d13fbaa06b59c4bdd48ab454d1753424de2fae379adab9423c40e1a"
+      },
+      "annotation_digest": "d707854e8777e2e862688083cfac8a417846b4af00cccf310af50b2d27823496",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_12",
+      "video_id": "1/12",
+      "source_group": "merged-scene-1-12",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "4f0110ace096498ff56b61bd704c9d7aa24842384deb9173146cc7904ae192e8",
+      "assets": {
+        "export/dynamic_mask.npz": "b67b2595b65f615385629ed264a7cdf6f3326ab4222e8842bba4e4e68346cd62",
+        "export/qa.json": "76b1a9605bdbd3ad030ce54b888612415c8b3f7d805ee8dc40bb212dc39a28db"
+      },
+      "annotation_digest": "014f01c6ccf353bcae2e46aa199cd3683c6b0fd3d4c5080bf69578a9be48e447",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c1_14",
+      "video_id": "1/14",
+      "source_group": "merged-scene-1-14",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "b85392c015286c4950ea8769f8c6d1af9e659e10ea9438988458b7519ac312f0",
+      "assets": {
+        "export/dynamic_mask.npz": "275eca2be24af1d94a6acb63b63ef42c2e2823ed0a8a027d3033bb62d6b2dc49",
+        "export/qa.json": "d0ff0818eee633fcff0f6493872d1a4b485407d110a6e88ba762c78721acf9ab"
+      },
+      "annotation_digest": "aa42e8f73b32a62c2eccb0680715f86b8d0db0c34649f7a0c4b1f5b52987e160",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_15",
+      "video_id": "1/15",
+      "source_group": "merged-scene-1-15",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "c45631697d217a443fcd74547a2a20d8722666c6986dc3d279376d9bcc61288c",
+      "assets": {
+        "export/dynamic_mask.npz": "b07733524201fcc73e5013634e201ff3a56b5c079f93d1899b1c05e0a095c360",
+        "export/qa.json": "bafbb7f4fb4a00460ce9b6650669d54f7240b3b097864bc4501966b8979b140b"
+      },
+      "annotation_digest": "a053b3bdf954f9ea9eb36f1805c4d107d8ddbbc758aa9e3f4183bc144b0d5a81",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_16",
+      "video_id": "1/16",
+      "source_group": "merged-scene-1-16",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "2611fb71f19568bef6f0ab53a5f031d518ecf940a21750bc3f139432d76e8af5",
+      "assets": {
+        "export/dynamic_mask.npz": "cb4df1d80c3a6d72b374eb7275da328e089c60f16912a4700e7d0d4ff70f03d9",
+        "export/qa.json": "2bd223bad612df646db22d536ddba1958cf9229d78bad319df00438ab8589181"
+      },
+      "annotation_digest": "74aed3ddd84a7052fe8264970aedbe7455323eecd3c57549a7f2f14fff771e8b",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c1_17",
+      "video_id": "1/17",
+      "source_group": "merged-scene-1-17",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "2b4d3ec57d4856aff54932e172e5f4420fd8fe97f22a99e59d8530a085d5346b",
+      "assets": {
+        "export/dynamic_mask.npz": "7fad5e39532acc4756943f7c2570802da1545a5c7a19548a1279bc8e2b5635cd",
+        "export/qa.json": "76ca187815eb7bedfb14020d99ab53663b44fc7716abbb6735ef8392071f1e8c"
+      },
+      "annotation_digest": "289a9b315147c924e615ed3158fa2385adb30d0eeae08b0b451caf168ce3af6b",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_18",
+      "video_id": "1/18",
+      "source_group": "merged-scene-1-18",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "9c1bdec9a377f616016a2e2c1d7c4f4416fe722c94d1ebc9fae5865f2f335c4a",
+      "assets": {
+        "export/dynamic_mask.npz": "198182e79b39d7a2680ccadf86e0dbdd41e20ccdbaee9081d5bc951b11996f38",
+        "export/qa.json": "f5e80ebfcdc49af2631599eaf0e742f8fe2430323abfb700f71574ecfc13ecff"
+      },
+      "annotation_digest": "50b22c7eec7d243b380627576b02cf09a601c5bda01d332244a695fb4bd8a51a",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_19",
+      "video_id": "1/19",
+      "source_group": "merged-scene-1-19",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "4a97036792bb95aab5ad707022911b322ce675a2e067222ec226778fd7279b9d",
+      "assets": {
+        "export/dynamic_mask.npz": "62e09db3780a21b0d2ef6db9b2ae88f70fd36f55c0b3f3e38e6160a7e697d8f6",
+        "export/qa.json": "4fa7df51af11c3ab2333d33365a6e275deb37e681c9ca83bb3399d3f8961f18c"
+      },
+      "annotation_digest": "9d1152007d29c7746ab2ac6b05233fb59a522a055ff19711c83dd067d0a59b99",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_20",
+      "video_id": "1/20",
+      "source_group": "merged-scene-1-20",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "4d8fc21994bf80151f0dd353ad4f89a93f1c68ccfa990bbb950f279a970887cd",
+      "assets": {
+        "export/dynamic_mask.npz": "662b0be3294018b282fcf168b92a55793c248c49b5e1224b1b69c19d2c86ba2a",
+        "export/qa.json": "e1d2f3d86d8552bd6971b96d03b21a5aae31180cc2b4a9e9fde6f6c4e8915e44"
+      },
+      "annotation_digest": "6fdfdbd17e0ff20e03498ffcefa3f1fc134ca11980f22c85e63a5dbc96950e86",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c1_21",
+      "video_id": "1/21",
+      "source_group": "merged-scene-1-21",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "7be8c68620e38c83b50eca81a7c6877527e3f89b98b78befb2db48dcf219eefa",
+      "assets": {
+        "export/dynamic_mask.npz": "5f4e65cb2ad0a0be37c7b45689f18f802a69d20363d14bbbe6c28de862c70ad7",
+        "export/qa.json": "817941a7fceea0e34e8218d7ddc7f90136177ee4eb2b14a18da5b5b8eeebc40e"
+      },
+      "annotation_digest": "e0e9e4f4aba15e343f38483aacd4482a36dde9edba109187983601fa94c13bf8",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_22",
+      "video_id": "1/22",
+      "source_group": "merged-scene-1-22",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "ca54b582cd88c2184c0d4ac97af17321d91f637d43c1b1077ea8203ab820183c",
+      "assets": {
+        "export/dynamic_mask.npz": "fc836342055406a679afd16ead7919730d48593f1175d662acf2cd797a94c80b",
+        "export/qa.json": "245143fe54ef1e7670e378747412087ab9f436267139fb78e37015a5942cf5bb"
+      },
+      "annotation_digest": "caecdbe9257c2653247e56e6617a386b20027d0bfb50328e17d3796d2c45089c",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_28",
+      "video_id": "1/28",
+      "source_group": "merged-scene-1-28",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "9f61e65f8b8f860a74d99813ef7a6cba2b1bd278073e2266caa58acdaf086897",
+      "assets": {
+        "export/dynamic_mask.npz": "015a6ed4b0e7d8fbb98158d21edeed6b5bca4473aa755135bbacdd4c20d2ec54",
+        "export/qa.json": "02a9d3192ca4777d1133416793d04fe47be3f7ff111c312e5d31894a9e9be1dc"
+      },
+      "annotation_digest": "8f1f6312d1972ee07bdba177c77b649938db6001cc12944b6483fe0550591228",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_30",
+      "video_id": "1/30",
+      "source_group": "merged-scene-1-30",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "2f28e44af123af021acdd829b0f7ade6177821857d67839b32a9b056db1fac5b",
+      "assets": {
+        "export/dynamic_mask.npz": "f0c518f5ca9eba2cca20d923a1572e228ec1e5d0a43f83976b4ccb79c8885b36",
+        "export/qa.json": "ec73ab9df0db6f29b9d5ae6a088ba54a0d7bf62900747ef94d3595ca4a322137"
+      },
+      "annotation_digest": "19fa74e913dfd8d477ac83d82bbbb6ad67b87a0ee6a60cd263524d5f4866bb9c",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c1_31",
+      "video_id": "1/31",
+      "source_group": "merged-scene-1-31",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "9c1298b90206392f98fb12f425dd07049cd2dfb79267d0e1d6174f216ebdda8f",
+      "assets": {
+        "export/dynamic_mask.npz": "c1e2257b4acb18564b1ca33eb0586f3a89be72684492c4ed9a256513a4cd85a9",
+        "export/qa.json": "d885de860b628d54065e292add7144fbab83805eee131a6fe45db50c1a496300"
+      },
+      "annotation_digest": "ea46d0ca2bffc7471fc7605d1b7b5c9b97a7846830ac288a10a8ae781eb9ee81",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c1_34",
+      "video_id": "1/34",
+      "source_group": "merged-scene-1-34",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "1927ff47b15e32adf84af6933fe7482acc71a330fa0219a002c9ea83b8a19e4f",
+      "assets": {
+        "export/dynamic_mask.npz": "e3d9c0b63b1804d064b6a9da488a9bb5d36c21dc3d9cca9e60f3e87be84089b4",
+        "export/qa.json": "1ca0277bb935e365dad6bc87a9b9b2150f7f4376c964073b5a9d0b157a242737"
+      },
+      "annotation_digest": "bad0137948ea5cb6931554a50dfce480fff22f150cabafb97c165dc86d07cf09",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c2_1",
+      "video_id": "2/1",
+      "source_group": "merged-scene-2-1",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "565cd6ced0555a6ebe02d7d829796aa69a16ed5a23825f88098867d790df53bc",
+      "assets": {
+        "export/dynamic_mask.npz": "6558523e47c919863a665f05aedfa419d41275b00018257321c4bdb068c6b7ef",
+        "export/qa.json": "05ffb3e82476db5be35b633dc43ce5875efa7bfae423d90bcbe0ea34d5da3740"
+      },
+      "annotation_digest": "3e26e2923b5cd7a4c371028c41b9f473ed08da7a2182409ae86a052b1dd53027",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c2_2",
+      "video_id": "2/2",
+      "source_group": "merged-scene-2-2",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "18c69d42e7d62a39db226c87b789437f6cd2bef962e14d032581972d568f60cb",
+      "assets": {
+        "export/dynamic_mask.npz": "6c949793d46aa8476ecad7ba67c6ea8f7d86e1b438bb36a7ebb5009f3a07071a",
+        "export/qa.json": "372f4d35a29ec0dae4b4aefff467c865c7f2d5f437f5fdebae637ff4543fb5fd"
+      },
+      "annotation_digest": "bad612f9182855953471afc3b82e32cea818d5a7b2cf7387f9c80d48952a5667",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c2_5",
+      "video_id": "2/5",
+      "source_group": "merged-scene-2-5",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "1d44841fcb8dc49b8dde946578191dbec7de4c92ad99b182a0c7813c9c2bee66",
+      "assets": {
+        "export/dynamic_mask.npz": "2beb6c73fe1032241cf5b51d6c187562dad78b4d6c0ae6ca12c43f1591630a55",
+        "export/qa.json": "913c2eaea2e1f004e9c8fb4158587bbc746ad0ef5c82e48baa96dbab17b9ae17"
+      },
+      "annotation_digest": "32dff290f96c8f0ab62b44f74457ecfc12b2661782387b2f3958ba5e94aefda5",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c2_7",
+      "video_id": "2/7",
+      "source_group": "merged-scene-2-7",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "54a06731ef5ac36aa3dc490c584414bb0a850698ab7356eadd3bf6bfcfd86183",
+      "assets": {
+        "export/dynamic_mask.npz": "041f1f7e16282aa14922af0ea7b4deb60b7ddec57be08f9de30963c3832933c7",
+        "export/qa.json": "2209d5db71361fd0b2dfac16dd9f1f855cfb969aadade60125796ab42a5d63b9"
+      },
+      "annotation_digest": "5760da5c3e733c4d60645e60deab9e1ecfd31b0c243bab5a300b26fa1f240653",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c2_9",
+      "video_id": "2/9",
+      "source_group": "merged-scene-2-9",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "77890468a420e004c886d42975e5fad78c61a367f902f49e49c56365ac30c74d",
+      "assets": {
+        "export/dynamic_mask.npz": "948f3dad1e69ae69d2bd4725b8d51db953e5d91da1db022d21191a1df76abce8",
+        "export/qa.json": "9f43f0153e6ac077ef78f37b021894f09d2f5b5464a8527bc9f97f91f7f6fa8b"
+      },
+      "annotation_digest": "71271f261db7b7165d0f82a9ac0bc0fdda94debd781a5da446d147c4fc0fdbfe",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c2_10",
+      "video_id": "2/10",
+      "source_group": "merged-scene-2-10",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "cc9bdf3b92e4c08d1d4ea5fae1d129e4b9b0da664dc59fe0f3db57435dd346e3",
+      "assets": {
+        "export/dynamic_mask.npz": "a45048906f15e801bf2a854ca5db39d15e7c2fb7bd870f30aaaf46ae3dfd9ff6",
+        "export/qa.json": "fcaef3890ec2193bb7e5a1ed3c8f5e3f6a09663c79e0420844bc64226160565f"
+      },
+      "annotation_digest": "dc7b7b23d1a790eb90ccbbcc945eb2d017bb3d3a4147b2ed222137e5a9e7cd93",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c2_12",
+      "video_id": "2/12",
+      "source_group": "merged-scene-2-12",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "dcd4c60f06c010f1f8eb96d09d6bb5c59891b1bebe677d55e79241f34d61ec79",
+      "assets": {
+        "export/dynamic_mask.npz": "3e339a91fa91f1dd519df27aa5772ff4132071bb0c756415061122e7fa751d51",
+        "export/qa.json": "c777dcddaa9b6cb39ad5e93a61c654b8f81a9ee9e6d5fb4b1896b4780e3705cf"
+      },
+      "annotation_digest": "de2768fc6c9cef3ad554e58cc518bf145e5eb529a8be2a6151b81fdb6006258a",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c2_13",
+      "video_id": "2/13",
+      "source_group": "merged-scene-2-13",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "b0f2ec15888d99c92e03d9c2f2567e2737efac78f90d8796548363064ca5d4b1",
+      "assets": {
+        "export/dynamic_mask.npz": "01cc225c1d3f3aa033c8a4bf1fc6a4fb4462678fe6c1d472c5c33881f0d60bd3",
+        "export/qa.json": "3f1acb426de39b0a71d5ea4a491f9f23df56f56957aae23cc552071cfae42df2"
+      },
+      "annotation_digest": "5067dac40d5d48335f6ae435b38898bfd9aa8173a25cf3ab91026c26777cd681",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c2_15",
+      "video_id": "2/15",
+      "source_group": "merged-scene-2-15",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "017bcf9053a569102f90084945b547c7fac6c48944231dc4fe2fa0b91da0d796",
+      "assets": {
+        "export/dynamic_mask.npz": "2f1b9ac856922a49430f12581fa6ff36d68a27e50872d7c3c6ffc9ea6d10a41c",
+        "export/qa.json": "b320db39caa15ec5049fad6bb9bbae213b48531f9438569300515839f9cbc9de"
+      },
+      "annotation_digest": "ebeb8297447d4116cef9e4f2e68996e0105a6bcc2154d42b079dd368b5e6e68b",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c2_17",
+      "video_id": "2/17",
+      "source_group": "merged-scene-2-17",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "cf9af69875a2d555962516b6933be1bedd6c805322b341ddecd95fc27162fa74",
+      "assets": {
+        "export/dynamic_mask.npz": "dd6907f0c019d4bc11a4fb4220c3f3039a6d9771c2b5b51795b097d327f919ef",
+        "export/qa.json": "13ea2c6f9408f812f82c1b40dedc97231e50e1feb3fb18212132894d061dca70"
+      },
+      "annotation_digest": "1dea4dd2b628c12bc35bf943a2e190bfa4aa9733e7f472719dcef20873ccdab3",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c2_22",
+      "video_id": "2/22",
+      "source_group": "merged-scene-2-22",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "b1400da90f7e43c03701abf147796638c3262cac74844552199411458129bd9f",
+      "assets": {
+        "export/dynamic_mask.npz": "be315e9f6f12bc5c16843cc533c300f238de977b9f6cd9f9484edc5c8e04b41a",
+        "export/qa.json": "5311b9266134cbee049500d9974af6d7992fcaee627e4ca757bf3186f4b28308"
+      },
+      "annotation_digest": "b840f872e0b917e5586e599571835303a9be8ad3bac7966dd8f2ab1198772efe",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c2_31",
+      "video_id": "2/31",
+      "source_group": "merged-scene-2-31",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "cf92ead5b5ffdf5d5263d16ddcad56d1df861c283634e8e61d904efd9d256e2d",
+      "assets": {
+        "export/dynamic_mask.npz": "47dd24e1680e18e2115dce54102383dc1351a246d881ced9f9cffa147371a8c0",
+        "export/qa.json": "24b568716d0171b7c30a787294ff0044d04f97a90ce3a3be0ac12d5723fb96a8"
+      },
+      "annotation_digest": "dbf3cfa026f90c7f10b2e110d3dedca4a0499558ab9ebb56d2d8d65b42c52051",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c2_33",
+      "video_id": "2/33",
+      "source_group": "merged-scene-2-33",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "eacf947f46eb57f2dfb0f869493dd7e019cc05c313ee3361ed87274ec3cec7d5",
+      "assets": {
+        "export/dynamic_mask.npz": "26084ba45b8cdc406f4ed5fccfa0ea466b7a0fdcd6a7ddabbd2e6356dd0c9d95",
+        "export/qa.json": "e5be98e451847e8c51d7fabe7c6db7b126c59a30b8d520eb804413300824d0fd"
+      },
+      "annotation_digest": "49b86393305e4fb98295ceabdf4bd6b33654ee6811f9bdfdcf3174020257b305",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c2_34",
+      "video_id": "2/34",
+      "source_group": "merged-scene-2-34",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "a4abfd5baa671cbff41bc520d7762951316bcabecb7d392fe4252be84432f59c",
+      "assets": {
+        "export/dynamic_mask.npz": "665d891cd36ca4daf242917b692b91987f35428a7b297b55edaf3fcb7d5bb5dd",
+        "export/qa.json": "5f01bee8b26185a3e4f9369c3217aa09a3f5420c60229c534f08960fd0b45aa7"
+      },
+      "annotation_digest": "b4c79e859fb749180cf95b423f3bea4b5a2c3d38aeb68bb118454583721ed40d",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c3_3",
+      "video_id": "3/3",
+      "source_group": "merged-scene-3-3",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "2e012b3535f52ca612431d395b1bac357715ab8629583f840cab5de2e1410e7e",
+      "assets": {
+        "export/dynamic_mask.npz": "a5d3aacb89488749605405634133993a8be5733a15c0b0aee3fbb82c8353f58f",
+        "export/qa.json": "3aa00c0ee738f653625a827396ce0a59308972bb5227a2cfe81efb47ef8cf9f0"
+      },
+      "annotation_digest": "f435fe895b9f0ec728174525999015def70901fe2b89d38a784cd8564e697a16",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c3_4",
+      "video_id": "3/4",
+      "source_group": "merged-scene-3-4",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "15d08a5f06e38bc30d7b34657e849a59af670920524dcca602ca1ef0b4d3d475",
+      "assets": {
+        "export/dynamic_mask.npz": "afaa5ec16dfe082d0a4bb9eb4aa0a3d8e09d0ab03eaf5957ca80ebc548e4b882",
+        "export/qa.json": "50588fcd755b772994940592136207a9a6bec132e173268fa5d7ca73f1f8dc97"
+      },
+      "annotation_digest": "1f1781092203c6211af8290f846427ec81876cb727f2d27c6466658882dd2d2f",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c3_8",
+      "video_id": "3/8",
+      "source_group": "merged-scene-3-8",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "d96fb96e87c9cbfe26e6cbc0503d6864d87924a802d2636c3c843032f08dcc96",
+      "assets": {
+        "export/dynamic_mask.npz": "8f626dbecebeb05dc19583e246fa52a0bfa51862cb50627938859bafbf08ce4e",
+        "export/qa.json": "c3292cb70c3a15ac869dbbd19fb84899daa8b14e21907ac44bc62941bb0a1570"
+      },
+      "annotation_digest": "93de199b5084771f5f7306bb3f041e0ea71b24cce0f939eae309443851152f15",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    },
+    {
+      "id": "heldout_c3_9",
+      "video_id": "3/9",
+      "source_group": "merged-scene-3-9",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "e0b81445e758d717f6206c11ab8b67cd86519e7a56dacefa997348d4ce126230",
+      "assets": {
+        "export/dynamic_mask.npz": "7956e5257e1dba4c1784bf507dc92a9a9b6ba816e95ef74a5af88f0a803f9745",
+        "export/qa.json": "6299ddfd2b949f00c37bf2383f0f3cf9ffa1a28690a63e014592ddb84afabcfa"
+      },
+      "annotation_digest": "8240e1bbe695640cf8e2cfabe6b5071cc5aab17b5077d1d8632fbb994b83bff5",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": false
+    },
+    {
+      "id": "heldout_c3_12",
+      "video_id": "3/12",
+      "source_group": "merged-scene-3-12",
+      "evaluation_group": "heldout",
+      "split": "test",
+      "video_sha256": "925d0e73f38f78faf44ac0d13aab25c59d4752b5bf8286175a6df9231b091014",
+      "assets": {
+        "export/dynamic_mask.npz": "e7cbd2d59e960a8f87229309550f934ffa79a5a5ce931257f4cfafb1107b61e6",
+        "export/qa.json": "234674addb5b261e6514eea13ca0e57b9daea9fe8292b59207f2fc11c8830404"
+      },
+      "annotation_digest": "c4133d4b1341d31ecb1fa7ba16745503ae63f639cad04036629641c42f7080c7",
+      "mask_tree_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "full_frame_review": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Copy to configs/local.toml. Paths may be absolute or relative to the repository.
+data = "data"
+checkpoints = "checkpoints"
+python = "/opt/reconstruction/bin/python"
+blender = "/opt/blender/blender"
+scorer_python = "/opt/scorer/bin/python"
+gpu = 0
+evaluation_gpu = 0
+
+# Maximum candidates per training video. The paper uses 3. Test always uses 1.
+# Larger budgets can increase model charges and GPU use. Set before prepare.
+train_candidates = 3
+
+# Use endpoints without embedded credentials. Supply both keys via the environment.
+agent_url = "https://agent.example.invalid/v1"
+judge_url = "https://judge.example.invalid/v1"
+agent_model = "YOUR_AGENT_MODEL"
+judge_model = "YOUR_JUDGE_MODEL"
+# Enable only for judges that use the vLLM chat template switch.
+judge_template_disable_thinking = false

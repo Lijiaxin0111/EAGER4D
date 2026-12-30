@@ -1,0 +1,37 @@
+{
+  "catalogs": {
+    "f7421d0de333fde5c573e80f9b9f91b3d530bf7db5643ec7af86e015bc14095d": {
+      "module": "benchmark_metrics",
+      "profile": "split_ids"
+    },
+    "5037d79783ee81c7ba1986e74b974a1a9aa35e41819f017e7b67de768f3eb29b": {
+      "module": "benchmark_metrics",
+      "profile": "legacy"
+    },
+    "b58719ee0c581fbdec685dbf601d301a63653d3b3bee34c716014f5de5bd8f6a": {
+      "module": "paper",
+      "profile": "legacy"
+    }
+  },
+  "profiles": {
+    "split_ids": {
+      "statistics_sha256": "79880047f2207a441c93e4d88202f5255e14d4d681f3b1cd3ec3b1600fcbec83",
+      "manifests/split.json": "30279ff1cbd93381e5976860034bbcfdd2e128ff41379cfa00b95e6b436ccdf9",
+      "src/evaluation/benchmark/dataset.py": "a6166b9eff603c31010f3f4ebd7ac166b7e5df004c94732dd4ae248074d154c3"
+    },
+    "legacy": {
+      "statistics_sha256": "9ba6f78a0509a3b17735671e5d23eaa1b181443087914e830ad938d4c7c1c2bd",
+      "manifests/split.json": "cfce410c94c67d36c6ad2d04d3192e11fa5a6d0c5740548c6c798faf38d35bd1",
+      "src/evaluation/benchmark/dataset.py": "b82d39622364cf5b1613329c697bd35c99759a8096692b3c7b848c89acb87290"
+    }
+  },
+  "files": {
+    "src/__init__.py": "b0509fb0f52535dfc03c50e3242bb0fb24edb52f60246eabc514ba670ed902cc",
+    "src/config.py": "7ad8fd629d80e094e3526fd6d228e1419b84e4e6f89b3450ea96082c4eb99f85",
+    "src/evaluation/__init__.py": "dc47a8ac724ee42d60cf8bee00a6e29848c8c623a1d0934e3fcca4d3a23af287",
+    "src/evaluation/benchmark/__init__.py": "f8fdd2413ec191abeb51c9cdb2ac9f8d908769dc9e67263ed53fd772c61248a3",
+    "src/evaluation/fvd.py": "fe1bffbb44e501bbd1bbe74031bfcc64657f7d0f6670f8dc0cf01e8a8a8071c1",
+    "src/io.py": "5e032fc915268b821e5f9ea826a23f4a5a367a8a22fa69919e7046b6955e34ea",
+    "src/process.py": "d5af0affc37d5910e8df6a4961d562b0f2f41a324bf5630a50b652a05cad88e2"
+  }
+}
