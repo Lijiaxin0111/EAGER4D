@@ -16,13 +16,13 @@ It requires no videos, model access or GPU.
 
 ## Connect Omni4D-Evolve
 
-From the EAGER4D root, clone [Omni4D-Evolve at `beb69af`](https://github.com/heyuting395-design/Omni4D/tree/beb69afa6acb6ee48ba6784813e0cc0b3a928ee6)
+From the EAGER4D root, clone [Omni4D-Evolve at `0b55633`](https://github.com/heyuting395-design/Omni4D/tree/0b55633dac50b42895d98983985404bc98ba16f8)
 once. EAGER4D uses the benchmark modules directly. The separate baseline
 setup is only needed to run the benchmark's own baselines.
 
 ```bash
 git clone --no-checkout https://github.com/heyuting395-design/Omni4D.git ../Omni4D-Bench &&
-git -C ../Omni4D-Bench checkout --detach beb69afa6acb6ee48ba6784813e0cc0b3a928ee6 &&
+git -C ../Omni4D-Bench checkout --detach 0b55633dac50b42895d98983985404bc98ba16f8 &&
 export OMNI4D_ROOT="$(cd ../Omni4D-Bench && pwd)"
 python -m eager4d.paper --check-benchmark
 ```

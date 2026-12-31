@@ -262,7 +262,7 @@ Clone the [pinned benchmark](docs/EVALUATION.md#companion) once. If you already 
 
 ```bash
 git clone --no-checkout https://github.com/heyuting395-design/Omni4D.git ../Omni4D-Bench &&
-git -C ../Omni4D-Bench checkout --detach beb69afa6acb6ee48ba6784813e0cc0b3a928ee6 &&
+git -C ../Omni4D-Bench checkout --detach 0b55633dac50b42895d98983985404bc98ba16f8 &&
 export OMNI4D_ROOT="$(cd ../Omni4D-Bench && pwd)"
 
 python -m eager4d.paper --check-benchmark &&

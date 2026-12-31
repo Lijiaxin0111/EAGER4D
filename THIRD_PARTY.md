@@ -20,7 +20,7 @@ hash-checked scoring view. Upstream Scorer and Checker files remain intact.
 The [Omni4D-Evolve benchmark](https://github.com/heyuting395-design/Omni4D) is a separate
 dependency for registered paper runs and new benchmark measurements.
 Its source is loaded from a user-provided checkout under its own terms.
-See the [pinned revision](https://github.com/heyuting395-design/Omni4D/tree/beb69afa6acb6ee48ba6784813e0cc0b3a928ee6) and [setup instructions](docs/EVALUATION.md#companion).
+See the [pinned revision](https://github.com/heyuting395-design/Omni4D/tree/0b55633dac50b42895d98983985404bc98ba16f8) and [setup instructions](docs/EVALUATION.md#companion).
 
 Video data, reviewed exports, model weights, CLI software and provider
 access have separate terms. No access or redistribution rights for those
